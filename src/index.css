@@ -44,3 +44,13 @@ body { @apply bg-white text-slate-700 antialiased font-sans; }
   html { scroll-behavior: auto; }
   .animate-marquee { animation: none; }
 }
+
+/* Legal pages (/privacy-policy/, /terms/) */
+.legal ul { list-style: disc; padding-left: 1.5rem; }
+.legal ul > li + li { margin-top: .5rem; }
+.legal a { color: var(--color-brand-700); text-decoration: underline; text-underline-offset: 2px; }
+.legal h3 { font-weight: 700; color: var(--color-ink); font-size: 1.125rem; margin-top: 1.5rem; }
+.legal code { font-size: .85em; background: #eef2f7; padding: .1em .35em; border-radius: .3em; word-break: break-all; }
+.legal table { width: 100%; border-collapse: collapse; font-size: .925rem; }
+.legal th, .legal td { border: 1px solid #e2e8f0; padding: .6rem .75rem; text-align: left; vertical-align: top; }
+.legal th { background: #f1f5f9; color: var(--color-ink); }

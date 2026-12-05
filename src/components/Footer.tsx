@@ -3,9 +3,9 @@ import { Mail, Globe } from 'lucide-react'
 const YEAR = new Date().getFullYear()
 
 const cols = [
-  { title: 'Product', links: [['Features', '#features'], ['How it works', '#how-it-works'], ['Plans', '#plans'], ['FAQ', '#faq']] },
-  { title: 'Platform', links: [['Lead pipeline', '#features'], ['Applications', '#features'], ['Video meetings', '#features'], ['AI course matching', '#features']] },
-  { title: 'Company', links: [['Technoheaven', '#contact'], ['Book a demo', '#contact'], ['Contact sales', '#contact']] },
+  { title: 'Product', links: [['Features', '/#features'], ['How it works', '/#how-it-works'], ['Plans', '/#plans'], ['FAQ', '/#faq']] },
+  { title: 'Platform', links: [['Lead pipeline', '/#features'], ['Applications', '/#features'], ['Video meetings', '/#features'], ['AI course matching', '/#features']] },
+  { title: 'Company', links: [['Technoheaven', '/#contact'], ['Book a demo', '/#contact'], ['Contact sales', '/#contact']] },
 ]
 
 export default function Footer() {
@@ -44,7 +44,11 @@ export default function Footer() {
         </div>
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-8 text-xs sm:flex-row sm:items-center">
           <p>© {YEAR} Technoheaven. All rights reserved.</p>
-          <p>HeavenxCRM is a product of Technoheaven.</p>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <a href="/privacy-policy/" className="hover:text-white">Privacy Policy</a>
+            <a href="/terms/" className="hover:text-white">Terms of Service</a>
+            <span>HeavenxCRM is a product of Technoheaven.</span>
+          </div>
         </div>
       </div>
     </footer>

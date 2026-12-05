@@ -4,11 +4,11 @@ import { Menu, X } from 'lucide-react'
 import { Button } from './Section'
 
 const links = [
-  { href: '#features', label: 'Features' },
-  { href: '#how-it-works', label: 'How it works' },
-  { href: '#why', label: 'Why HeavenxCRM' },
-  { href: '#plans', label: 'Plans' },
-  { href: '#faq', label: 'FAQ' },
+  { href: '/#features', label: 'Features' },
+  { href: '/#how-it-works', label: 'How it works' },
+  { href: '/#why', label: 'Why HeavenxCRM' },
+  { href: '/#plans', label: 'Plans' },
+  { href: '/#faq', label: 'FAQ' },
 ]
 
 export default function Navbar() {
@@ -29,7 +29,7 @@ export default function Navbar() {
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
-        <a href="#top" className="flex items-center" aria-label="HeavenxCRM home">
+        <a href="/" className="flex items-center" aria-label="HeavenxCRM home">
           <img src="/heavenxcrm-logo.png" alt="HeavenxCRM by Technoheaven" className="h-10 w-auto" />
         </a>
         <div className="hidden items-center gap-8 lg:flex">
@@ -40,10 +40,10 @@ export default function Navbar() {
           ))}
         </div>
         <div className="hidden items-center gap-3 lg:flex">
-          <a href="#contact" className="text-sm font-semibold text-slate-700 hover:text-ink">
+          <a href="/#contact" className="text-sm font-semibold text-slate-700 hover:text-ink">
             Contact sales
           </a>
-          <Button href="#contact">Book a free demo</Button>
+          <Button href="/#contact">Book a free demo</Button>
         </div>
         <button
           className="rounded-lg p-2 text-ink lg:hidden"
@@ -68,7 +68,7 @@ export default function Navbar() {
                   {l.label}
                 </a>
               ))}
-              <Button href="#contact" className="mt-2">
+              <Button href="/#contact" className="mt-2">
                 Book a free demo
               </Button>
             </div>
