@@ -3,8 +3,8 @@ import { Mail, Globe } from 'lucide-react'
 const YEAR = new Date().getFullYear()
 
 const cols = [
-  { title: 'Product', links: [['Features', '/#features'], ['How it works', '/#how-it-works'], ['Plans', '/#plans'], ['FAQ', '/#faq']] },
-  { title: 'Platform', links: [['Lead pipeline', '/#features'], ['Applications', '/#features'], ['Video meetings', '/#features'], ['AI course matching', '/#features']] },
+  { title: 'Product', links: [['Features', '/#features'], ['Student journey', '/#journey'], ['Security', '/#security'], ['Pricing', '/#plans'], ['FAQ', '/#faq']] },
+  { title: 'Platform', links: [['Facebook lead capture', '/#features'], ['Applications & visa', '/#journey'], ['Email automations', '/#features'], ['Task reminders', '/#features']] },
   { title: 'Company', links: [['Technoheaven', '/#contact'], ['Book a demo', '/#contact'], ['Contact sales', '/#contact']] },
 ]
 

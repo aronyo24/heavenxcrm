@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
 import { ArrowRight, CalendarCheck, Mail, CheckCircle2, Loader2, AlertCircle } from 'lucide-react'
 import { Reveal } from '../components/Section'
+import { CHOOSE_PLAN_EVENT, usePricing } from '../lib/pricing'
 
 const SALES_EMAIL = 'info@technoheaven.org'
 // No backend yet: FormSubmit (formsubmit.co) relays the form to SALES_EMAIL.
@@ -13,6 +14,15 @@ type Status = 'idle' | 'sending' | 'sent' | 'error'
 
 export default function Contact() {
   const [status, setStatus] = useState<Status>('idle')
+  const pricing = usePricing()
+  const [plan, setPlan] = useState('Not sure yet')
+  useEffect(() => {
+    const onChoose = (e: Event) => setPlan((e as CustomEvent<string>).detail)
+    window.addEventListener(CHOOSE_PLAN_EVENT, onChoose)
+    return () => window.removeEventListener(CHOOSE_PLAN_EVENT, onChoose)
+  }, [])
+  const planNames = (pricing?.plans ?? []).map((p) => p.name)
+  if (plan !== 'Not sure yet' && !planNames.includes(plan)) planNames.push(plan)
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
@@ -33,12 +43,14 @@ export default function Contact() {
           email: d.get('email'),
           phone: d.get('phone') || '-',
           team_size: d.get('size'),
+          plan: d.get('plan'),
           message: d.get('message') || '-',
         }),
       })
       const data = await res.json().catch(() => null)
       if (!res.ok || data?.success === false || data?.success === 'false') throw new Error(data?.message || 'Request failed')
       form.reset()
+      setPlan('Not sure yet')
       setStatus('sent')
     } catch {
       setStatus('error')
@@ -113,7 +125,16 @@ export default function Contact() {
                 <span className="mb-1.5 block text-xs font-medium text-slate-400">Phone / WhatsApp</span>
                 <input name="phone" className={input} placeholder="+880 ..." autoComplete="tel" />
               </label>
-              <label className="block sm:col-span-2">
+              <label className="block">
+                <span className="mb-1.5 block text-xs font-medium text-slate-400">Plan of interest</span>
+                <select name="plan" className={`${input} [&>option]:text-ink`} value={plan} onChange={(e) => setPlan(e.target.value)}>
+                  <option>Not sure yet</option>
+                  {planNames.map((n) => (
+                    <option key={n}>{n}</option>
+                  ))}
+                </select>
+              </label>
+              <label className="block">
                 <span className="mb-1.5 block text-xs font-medium text-slate-400">Team size</span>
                 <select name="size" className={`${input} [&>option]:text-ink`} defaultValue="2–5 counselors">
                   <option>Just me</option>

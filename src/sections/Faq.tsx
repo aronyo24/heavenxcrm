@@ -5,12 +5,14 @@ import { SectionHeading } from '../components/Section'
 
 const faqs = [
   ['Who is HeavenxCRM for?', 'Student admission consultancies, study-abroad agencies and education counselling firms — from a single office with a few counselors to multi-branch teams.'],
-  ['How do leads get into the CRM?', 'Facebook and Instagram Lead Ads sync automatically (real-time, with a backup sync so nothing is lost). Students who register on your website are created as leads too, and your team can quick-add walk-ins and phone enquiries in seconds.'],
-  ['Do we need Zoom or Google Meet for counselling sessions?', 'No. HeavenxCRM has built-in video and audio meetings. You schedule or start a meeting and the student receives a secure link by email — they join from their browser, no app install needed.'],
+  ['How do leads get into the CRM?', 'Connect your Facebook Pages with one "Continue with Facebook" click: Facebook and Instagram Lead Ads then sync automatically in real time, with a backup sync so nothing is lost. You can also import an Excel or CSV file, and your team can quick-add walk-ins and phone enquiries in seconds.'],
   ['Can counselors see each other\'s students?', 'Not by default. Each counselor sees only the students assigned to them. Managers and admins can see everything, and you can grant wider access to specific people such as team leads.'],
-  ['Will student email replies show up in the CRM?', 'Yes. Emails you send from the CRM go out from your company mailbox, and student replies are read back from that inbox and attached to the right student\'s timeline automatically.'],
+  ['Will student email replies show up in the CRM?', 'Yes. Connect Microsoft 365 or Google Workspace with one sign-in (or use any SMTP server). Emails go out from your company mailbox, and student replies are read back and attached to the right student\'s timeline automatically.'],
+  ['Can the CRM email students automatically?', 'Yes. Turn on automation rules and students get an email from your own templates when their lead status, pipeline stage or application status changes.'],
   ['Can we customise pipeline stages?', 'Yes. Stages are fully configurable — rename, reorder or add new ones, and mark which count as won or lost for reporting.'],
-  ['Where is our data stored?', 'HeavenxCRM can run on a dedicated server for your agency, so your student data stays under your control. Talk to us about cloud or private-server options.'],
+  ['Where is our data stored?', 'Every company gets its own workspace address and its own separate database. Your data is never mixed with another agency\'s. Custom plans can also run on a private server.'],
+  ['How is pricing calculated?', 'Plans are priced per company, not per user: one monthly or yearly price covers your team up to the plan\'s user and storage limit. Yearly billing gives you two months free.'],
+  ['Is our team\'s login secure?', 'Yes. Staff can turn on two-factor authentication with any authenticator app, and we can make it required for your whole company. Accounts lock after repeated wrong passwords and idle screens sign out automatically.'],
   ['How long does it take to get started?', 'Most agencies are up and running quickly. The Technoheaven team handles setup, imports your existing student list and trains your counselors.'],
 ]
 

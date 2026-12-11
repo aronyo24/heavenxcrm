@@ -51,8 +51,10 @@ export function Button({
   children,
   variant = 'primary',
   className = '',
+  onClick,
 }: {
   href: string
+  onClick?: () => void
   children: ReactNode
   variant?: 'primary' | 'ghost' | 'light'
   className?: string
@@ -66,6 +68,7 @@ export function Button({
   return (
     <a
       href={href}
+      onClick={onClick}
       className={`inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2 ${styles} ${className}`}
     >
       {children}

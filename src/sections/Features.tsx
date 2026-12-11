@@ -2,14 +2,12 @@ import {
   KanbanSquare,
   FileCheck2,
   MessagesSquare,
-  Video,
   ListTodo,
-  GraduationCap,
   Sparkles,
-  ShieldCheck,
   BarChart3,
-  Command,
-  Send,
+  MailCheck,
+  FolderOpen,
+  FileSpreadsheet,
 } from 'lucide-react'
 import type { ComponentType } from 'react'
 import { Facebook } from '../components/BrandIcons'
@@ -19,88 +17,74 @@ type Feature = { icon: ComponentType<{ size?: number; className?: string }>; tit
 
 const features: Feature[] = [
   {
-    icon: KanbanSquare,
-    title: 'Visual admission pipeline',
-    body: 'Drag students across stages from New to Enrolled. Rename, reorder or add stages any time — no developer needed.',
-    points: ['Drag-and-drop Kanban board', 'Won / lost stages for clean reporting', 'Priority and next follow-up dates'],
-    tint: 'from-sky-500 to-brand-600',
-  },
-  {
     icon: Facebook,
-    title: 'Automatic lead capture',
-    body: 'Facebook and Instagram Lead Ads arrive in the CRM in real time, with the original form answers attached.',
-    points: ['Real-time webhook + safety sync', 'Lead source attribution', 'Manager leads inbox for assignment'],
+    title: 'Facebook & Instagram lead capture',
+    body: 'Connect as many Facebook Pages as you run ads from with one "Continue with Facebook" click. New Lead Ads arrive in real time with the original form answers.',
+    points: ['Multiple Pages per company, each on/off', 'Pick which lead forms to import', 'Real-time webhook plus a safety sync'],
     tint: 'from-[#1877f2] to-sky-500',
   },
   {
+    icon: KanbanSquare,
+    title: 'Visual admission pipeline',
+    body: 'Drag students across stages from New to Enrolled, and give every lead a clear status, priority and next follow-up date.',
+    points: ['Drag-and-drop Kanban board', '8 lead statuses: New to Future intake', 'Archive and restore old leads'],
+    tint: 'from-sky-500 to-brand-600',
+  },
+  {
+    icon: FileSpreadsheet,
+    title: 'Bulk lead import',
+    body: 'Bring your existing student list across from Excel or CSV in minutes. Imported leads land in the inbox ready to be assigned.',
+    points: ['.xlsx and .csv files', 'Unassigned leads go to the manager inbox', 'Quick-add for walk-ins and phone calls'],
+    tint: 'from-emerald-500 to-green-600',
+  },
+  {
     icon: FileCheck2,
-    title: 'Application tracking',
-    body: 'One student, many courses. Track each application separately from Submitted to Offer Received to Enrolled.',
-    points: ['Per-course application status', 'Documents-requested stage', 'Snapshot of details at submission'],
+    title: 'Applications, offers, finance & visa',
+    body: 'One student, many courses. Track every application from submission through interviews and offers to enrolment, plus student finance and visa / CAS.',
+    points: ['11 application stages incl. conditional & unconditional', 'Finance and visa / CAS status per application', 'Visual student journey for local & international students'],
     tint: 'from-amber-500 to-orange-500',
   },
   {
-    icon: MessagesSquare,
-    title: 'Unified communication history',
-    body: 'Every email, call, WhatsApp, SMS, in-person visit and internal note lives on the student timeline.',
-    points: ['Send email from the CRM', 'Student replies synced from your inbox', 'Bulk email to selected students'],
-    tint: 'from-emerald-500 to-teal-500',
-  },
-  {
-    icon: Video,
-    title: 'Built-in video & audio meetings',
-    body: 'Schedule or start a meeting instantly. The student gets a secure link by email — no Zoom licence required.',
-    points: ['Pre-join lobby, camera & mic check', 'Peer-to-peer, encrypted media', 'Call requests from students'],
-    tint: 'from-violet-500 to-fuchsia-500',
-  },
-  {
-    icon: ListTodo,
-    title: 'Tasks, reminders & follow-ups',
-    body: 'Never miss a deadline. Create tasks, appointments and follow-ups linked to each student and counselor.',
-    points: ['Due dates and priorities', 'Pending / in-progress / done board', 'Overdue items surfaced on the dashboard'],
-    tint: 'from-rose-500 to-pink-500',
-  },
-  {
-    icon: GraduationCap,
-    title: 'University & course database',
-    body: 'Browse universities and courses by country, level, category, fees and scholarships — right inside the CRM.',
-    points: ['Country-specific entry requirements', 'Tuition fees with currency handling', 'Scholarship & career-support data'],
+    icon: MailCheck,
+    title: 'Email that works with your mailbox',
+    body: 'Connect Microsoft 365 or Google Workspace with one sign-in, or use any SMTP server. Emails go out from your own address and replies come back to the student.',
+    points: ['Microsoft 365, Gmail or SMTP', 'Student replies synced to the timeline', 'Branded templates and bulk email'],
     tint: 'from-indigo-500 to-blue-600',
   },
   {
     icon: Sparkles,
-    title: 'AI course matching & advisor',
-    body: 'Semantic search finds the best-fit courses for a student\'s profile and budget. AI also analyses resumes and answers questions.',
-    points: ['Meaning-based, not keyword, search', 'Budget & country filters', 'AI resume analysis and advisor chat'],
-    tint: 'from-amber-400 to-yellow-500',
+    title: 'Email automations',
+    body: 'Keep students informed without lifting a finger. Automatic emails go out when an application, pipeline stage or lead status changes.',
+    points: ['Rules you switch on and off per event', 'Your own editable templates', 'Runs in the background'],
+    tint: 'from-purple-500 to-violet-700',
   },
   {
-    icon: ShieldCheck,
-    title: 'Roles & data isolation',
-    body: 'Admins, managers and counselors each see exactly what they should. Counselors see only their own caseload by default.',
-    points: ['11 granular CRM permissions', 'Per-counselor overrides', 'Full CRM audit log'],
-    tint: 'from-slate-600 to-slate-800',
+    icon: MessagesSquare,
+    title: 'Every conversation in one timeline',
+    body: 'Emails, calls, WhatsApp, SMS, in-person visits, messages and internal notes all live on the student’s timeline, in date order.',
+    points: ['Log a call or WhatsApp in one click', 'Quick chat straight from the student list', 'Hand over a student with zero context lost'],
+    tint: 'from-emerald-500 to-teal-500',
   },
   {
-    icon: BarChart3,
-    title: 'Dashboards & analytics',
-    body: 'See leads, conversions, applications and team activity in real time — plus website visitor and form analytics.',
-    points: ['Live KPI dashboard', 'Visitor & submission analytics', 'Activity feed across the team'],
+    icon: FolderOpen,
+    title: 'Student documents',
+    body: 'Upload, view and download passports, transcripts, offer letters and certificates, kept with the student they belong to.',
+    points: ['Drag-and-drop upload', 'PDF, JPG, PNG, DOC and DOCX', 'Private to your team'],
+    tint: 'from-rose-500 to-pink-500',
+  },
+  {
+    icon: ListTodo,
+    title: 'Tasks, reminders & follow-ups',
+    body: 'Tasks, appointments and follow-ups linked to each student and counselor, with overdue and due-today counts always in view.',
+    points: ['Due dates and priorities', 'Pending / in-progress / done board', 'Overdue badge in the navigation'],
     tint: 'from-cyan-500 to-sky-600',
   },
   {
-    icon: Command,
-    title: 'Fast by design',
-    body: 'A command palette (Ctrl/⌘ + K) jumps to any student, page or action in a keystroke. Quick-add a student in seconds.',
-    points: ['Global search & quick actions', 'Quick-add student dialog', 'Light and dark mode'],
-    tint: 'from-teal-500 to-emerald-600',
-  },
-  {
-    icon: Send,
-    title: 'Notifications that reach students',
-    body: 'Students are notified by email about meetings, messages and updates, so they stay engaged and respond faster.',
-    points: ['Branded email templates', 'Meeting invitations with links', 'Password reset & secure login'],
-    tint: 'from-purple-500 to-violet-700',
+    icon: BarChart3,
+    title: 'Dashboards, roles & audit',
+    body: 'Live KPIs for leads, stages, applications and team activity. Admins, managers and counselors each see exactly what they should.',
+    points: ['11 granular CRM permissions', 'Counselor caseloads & limits', 'Full activity and audit log'],
+    tint: 'from-slate-600 to-slate-800',
   },
 ]
 
@@ -109,9 +93,9 @@ export default function Features() {
     <section id="features" className="relative bg-slate-50/70 py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <SectionHeading
-          eyebrow="Everything in one platform"
-          title={<>Everything your admissions team needs. <span className="text-gradient">Nothing it doesn't.</span></>}
-          lead="HeavenxCRM was built for how admission consultancies actually work: students, counselors, universities and deadlines. Here's what's included."
+          eyebrow="Platform"
+          title={<>Everything your admissions team needs. <span className="text-gradient">Nothing it doesn’t.</span></>}
+          lead="Every feature below is live in HeavenxCRM today. No roadmap promises, no “coming soon”."
         />
         <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((f, i) => (

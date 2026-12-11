@@ -2,10 +2,10 @@ import { Magnet, UserCheck, Presentation, FileCheck2, PartyPopper } from 'lucide
 import { Reveal, SectionHeading } from '../components/Section'
 
 const steps = [
-  { icon: Magnet, title: 'Capture', body: 'Leads arrive from Facebook & Instagram ads, website sign-ups, or are quick-added by your team.' },
+  { icon: Magnet, title: 'Capture', body: 'Leads arrive from Facebook & Instagram ads, Excel / CSV imports, or are quick-added by your team.' },
   { icon: UserCheck, title: 'Assign', body: 'Managers review the leads inbox and assign each student to the right counselor.' },
-  { icon: Presentation, title: 'Counsel', body: 'Counselors call, email or meet by video, shortlist courses with AI and log every touch-point.' },
-  { icon: FileCheck2, title: 'Apply', body: 'Track each course application through review, document requests and offers.' },
+  { icon: Presentation, title: 'Counsel', body: 'Counselors call and email students, and log every touch-point on the timeline.' },
+  { icon: FileCheck2, title: 'Apply', body: 'Track each application through documents, interviews, offers, finance and visa.' },
   { icon: PartyPopper, title: 'Enroll', body: 'Move the student to Enrolled and watch your conversion rate on the dashboard.' },
 ]
 
@@ -18,7 +18,7 @@ export default function Process() {
         <SectionHeading
           dark
           eyebrow="How it works"
-          title="From first click to enrolment — one connected process"
+          title="From first click to enrolment, one connected process"
           lead="HeavenxCRM mirrors the real admission journey, so your team spends time with students instead of chasing information."
         />
         <ol className="relative mt-16 grid gap-6 md:grid-cols-5">

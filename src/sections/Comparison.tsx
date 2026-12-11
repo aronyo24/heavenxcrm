@@ -4,14 +4,12 @@ import { Reveal, SectionHeading } from '../components/Section'
 type Cell = 'yes' | 'partial' | 'no'
 const rows: [string, Cell, Cell, Cell][] = [
   ['Built for student admissions (students, courses, intakes)', 'yes', 'no', 'no'],
-  ['Facebook & Instagram Lead Ads straight into the pipeline', 'yes', 'no', 'partial'],
-  ['Per-course application tracking', 'yes', 'partial', 'no'],
-  ['University & course database with entry requirements', 'yes', 'no', 'no'],
-  ['AI course matching on your own data', 'yes', 'no', 'no'],
-  ['Built-in video & audio meetings', 'yes', 'no', 'partial'],
-  ['Email sending + inbox reply sync per student', 'yes', 'no', 'yes'],
+  ['Facebook & Instagram Lead Ads from many Pages, straight into the pipeline', 'yes', 'no', 'partial'],
+  ['Per-course application tracking with offer, finance & visa / CAS', 'yes', 'partial', 'no'],
+  ['Microsoft 365 / Gmail sending + reply sync per student', 'yes', 'no', 'yes'],
+  ['Automatic student emails when a status changes', 'yes', 'no', 'partial'],
   ['Counselor caseloads & data isolation', 'yes', 'no', 'partial'],
-  ['No per-seat add-ons for core admission features', 'yes', 'yes', 'no'],
+  ['Flat price per company, not per seat', 'yes', 'yes', 'no'],
 ]
 
 function Mark({ v }: { v: Cell }) {

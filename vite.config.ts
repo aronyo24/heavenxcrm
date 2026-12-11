@@ -7,6 +7,12 @@ import { defineConfig } from 'vite'
 // dist/terms/index.html, so /privacy-policy/ and /terms/ are real pages.
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  // Local dev: /api goes to the Django backend (pricing from the Control Center).
+  server: {
+    proxy: {
+      '/api': { target: 'http://127.0.0.1:8000', changeOrigin: false },
+    },
+  },
   build: {
     rollupOptions: {
       input: {

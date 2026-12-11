@@ -69,8 +69,8 @@ const sections: LegalSection[] = [
           </li>
           <li>
             <strong>Customer content</strong>: what Customers and Users enter or upload into the Service, such as
-            lead and student profiles, academic records, application details, documents, tasks, notes, meeting
-            records and email messages.
+            lead and student profiles, academic records, application details, documents, tasks, notes, call
+            logs and email messages.
           </li>
         </ul>
         <h3>Information from connected services</h3>
@@ -140,7 +140,7 @@ const sections: LegalSection[] = [
               </td>
               <td>
                 To send the emails that Users write or trigger in the CRM (for example messages to students,
-                application updates and meeting invitations) from the connected mailbox.
+                application updates and follow-up reminders) from the connected mailbox.
               </td>
             </tr>
             <tr>
@@ -269,7 +269,7 @@ const sections: LegalSection[] = [
     body: (
       <ul>
         <li>to provide, run and maintain the Service and each Customer's workspace;</li>
-        <li>to send emails, notifications and meeting invitations that Users ask the Service to send;</li>
+        <li>to send emails and notifications that Users ask the Service to send;</li>
         <li>to answer demo requests, support questions and other messages;</li>
         <li>to keep the Service secure, prevent abuse and fix errors;</li>
         <li>to send service-related notices, for example about security, changes or billing; and</li>

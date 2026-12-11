@@ -1,15 +1,15 @@
 import { Facebook, Instagram } from '../components/BrandIcons'
-import { Mail, MessageCircle, Globe, Video, Phone, Inbox } from 'lucide-react'
+import { Mail, MessageCircle, FileSpreadsheet, Phone, Inbox, AtSign } from 'lucide-react'
 
 const items = [
   { icon: Facebook, label: 'Facebook Lead Ads' },
   { icon: Instagram, label: 'Instagram Lead Ads' },
-  { icon: Globe, label: 'Website sign-ups & applications' },
-  { icon: Mail, label: 'Email (send & receive)' },
-  { icon: Inbox, label: 'Shared inbox sync' },
+  { icon: FileSpreadsheet, label: 'Excel & CSV import' },
+  { icon: Mail, label: 'Microsoft 365' },
+  { icon: AtSign, label: 'Gmail / Google Workspace' },
+  { icon: Inbox, label: 'Student reply sync' },
   { icon: MessageCircle, label: 'WhatsApp & SMS logging' },
-  { icon: Phone, label: 'Audio calls' },
-  { icon: Video, label: 'HD video meetings' },
+  { icon: Phone, label: 'Call logging' },
 ]
 
 export default function TrustStrip() {

@@ -7,10 +7,8 @@ import {
   Users,
   FileText,
   MessageSquare,
-  GraduationCap,
   CalendarCheck,
-  Video,
-  Sparkles,
+  Inbox,
 } from 'lucide-react'
 import { Button } from '../components/Section'
 import { Facebook } from '../components/BrandIcons'
@@ -19,9 +17,9 @@ const sideItems = [
   { icon: LayoutDashboard, label: 'Dashboard', active: true },
   { icon: KanbanSquare, label: 'Pipeline' },
   { icon: Users, label: 'Students' },
+  { icon: Inbox, label: 'Leads inbox' },
   { icon: FileText, label: 'Applications' },
   { icon: MessageSquare, label: 'Communications' },
-  { icon: GraduationCap, label: 'Universities' },
   { icon: CalendarCheck, label: 'Tasks' },
 ]
 
@@ -40,7 +38,7 @@ function DashboardMock() {
         <span className="h-3 w-3 rounded-full bg-red-400" />
         <span className="h-3 w-3 rounded-full bg-amber-400" />
         <span className="h-3 w-3 rounded-full bg-emerald-400" />
-        <div className="ml-4 hidden rounded-md bg-white px-3 py-1 text-[11px] text-slate-400 ring-1 ring-slate-200 sm:block">app.heavenxcrm.com/crm</div>
+        <div className="ml-4 hidden rounded-md bg-white px-3 py-1 text-[11px] text-slate-400 ring-1 ring-slate-200 sm:block">youragency.heavenxcrm.com/crm</div>
       </div>
       <div className="flex">
         <aside className="hidden w-44 shrink-0 border-r border-slate-100 bg-slate-50/60 p-3 md:block">
@@ -132,7 +130,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full bg-white/80 py-1 pr-3 pl-1 text-xs font-medium text-slate-600 shadow-sm ring-1 ring-slate-200 backdrop-blur"
           >
             <span className="rounded-full bg-gradient-to-r from-brand-500 to-[#6d3fc0] px-2 py-0.5 text-[11px] font-semibold text-white">New</span>
-            AI course matching + built-in video meetings
+            Connect many Facebook Pages + Microsoft 365 & Gmail
             <ArrowRight size={14} />
           </motion.a>
           <motion.h1
@@ -149,8 +147,8 @@ export default function Hero() {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-slate-600"
           >
-            HeavenxCRM is the all-in-one CRM for admission consultancies and study-abroad agencies. Capture leads from Facebook and your website,
-            move each student through a visual pipeline, track every university application, and talk to students by email, call or video —
+            HeavenxCRM is the all-in-one CRM for admission consultancies and study-abroad agencies. Capture leads from Facebook, Instagram and Excel imports,
+            move each student through a visual pipeline, track every application through offer, finance and visa, and talk to students by email and log every call,
             without spreadsheets or five different tools.
           </motion.p>
           <motion.div
@@ -172,7 +170,7 @@ export default function Hero() {
             transition={{ delay: 0.45 }}
             className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate-500"
           >
-            {['Personalised onboarding', 'Your data, your server', 'Unlimited pipeline stages'].map((t) => (
+            {['Private database per company', 'Two-factor sign-in', 'Setup & training included'].map((t) => (
               <li key={t} className="flex items-center gap-1.5">
                 <CheckCircle2 size={16} className="text-emerald-500" /> {t}
               </li>
@@ -201,22 +199,22 @@ export default function Hero() {
           <FloatingCard className="-right-8 top-6" delay={1.05}>
             <div className="flex items-center gap-3">
               <span className="grid h-9 w-9 place-items-center rounded-xl bg-violet-100 text-violet-600">
-                <Video size={18} />
+                <CalendarCheck size={18} />
               </span>
               <div>
-                <p className="text-xs font-bold text-ink">Counselling call at 3:00 PM</p>
-                <p className="text-[11px] text-slate-500">Video link emailed to student</p>
+                <p className="text-xs font-bold text-ink">Follow-up due at 3:00 PM</p>
+                <p className="text-[11px] text-slate-500">Task reminder · Nusrat J.</p>
               </div>
             </div>
           </FloatingCard>
           <FloatingCard className="-right-6 bottom-10" delay={1.2}>
             <div className="flex items-center gap-3">
               <span className="grid h-9 w-9 place-items-center rounded-xl bg-amber-100 text-amber-600">
-                <Sparkles size={18} />
+                <FileText size={18} />
               </span>
               <div>
-                <p className="text-xs font-bold text-ink">12 matching courses found</p>
-                <p className="text-[11px] text-slate-500">Within budget · UK & Canada</p>
+                <p className="text-xs font-bold text-ink">Offer received · UK</p>
+                <p className="text-[11px] text-slate-500">Student emailed automatically</p>
               </div>
             </div>
           </FloatingCard>

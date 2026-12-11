@@ -35,7 +35,7 @@ const sections: LegalSection[] = [
           HeavenxCRM is a CRM for student admission consultancies and study-abroad agencies. Depending on the plan,
           it includes lead capture (including from Facebook Lead Ads and website forms), a lead and student pipeline,
           university application tracking, document management, tasks, email (including through a connected Gmail
-          or Microsoft 365 mailbox), video meetings, reporting and AI-assisted course matching.
+          or Microsoft 365 mailbox) and reporting.
         </p>
         <p>
           Each Customer gets its own workspace with its own database. We may improve, change or remove features
@@ -177,18 +177,6 @@ const sections: LegalSection[] = [
           Service, give support the Customer asks for, keep the Service secure, or comply with the law.
         </p>
       </>
-    ),
-  },
-  {
-    id: 'ai',
-    title: 'AI-assisted features',
-    body: (
-      <p>
-        Features such as AI course matching give suggestions to help Users. The suggestions may be incomplete or
-        inaccurate. They are not admission, immigration or legal advice. Users must check them against
-        universities' official requirements before relying on them. Data received from Google APIs is never used
-        for these features or to train AI models.
-      </p>
     ),
   },
   {

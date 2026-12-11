@@ -14,4 +14,7 @@ npm run preview  # serve the built site
   FormSubmit (formsubmit.co), which emails each request to `info@technoheaven.org`.
   The first submission sends an activation email to that inbox — click the link in it once,
   otherwise requests are not delivered.
-- Plans show "Custom quote" — edit `src/sections/Plans.tsx` to add real prices.
+- Pricing (packages, prices, "Most popular", highlights, comparison table) is managed in the
+  Control Center → **Plans & website pricing** and loaded from `GET {VITE_API_BASE_URL}/public/plans/`
+  (`src/lib/pricing.ts`). Set `VITE_API_BASE_URL` in `.env.production`; locally `npm run dev`
+  proxies `/api` to Django on port 8000. If the API can't be reached, built-in default plans are shown.

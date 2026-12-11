@@ -9,6 +9,9 @@ import Process from './sections/Process'
 import Roles from './sections/Roles'
 import Comparison from './sections/Comparison'
 import Plans from './sections/Plans'
+import Story from './sections/Story'
+import Journey from './sections/Journey'
+import Security from './sections/Security'
 import Faq from './sections/Faq'
 import Contact from './sections/Contact'
 
@@ -19,11 +22,14 @@ export default function App() {
       <main>
         <Hero />
         <TrustStrip />
+        <Story />
         <Problem />
         <Features />
+        <Journey />
         <Showcase />
         <Process />
         <Roles />
+        <Security />
         <Comparison />
         <Plans />
         <Faq />

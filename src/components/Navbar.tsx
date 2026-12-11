@@ -5,9 +5,9 @@ import { Button } from './Section'
 
 const links = [
   { href: '/#features', label: 'Features' },
-  { href: '/#how-it-works', label: 'How it works' },
-  { href: '/#why', label: 'Why HeavenxCRM' },
-  { href: '/#plans', label: 'Plans' },
+  { href: '/#journey', label: 'Student journey' },
+  { href: '/#security', label: 'Security' },
+  { href: '/#plans', label: 'Pricing' },
   { href: '/#faq', label: 'FAQ' },
 ]
 

@@ -5,14 +5,14 @@ const before = [
   'Leads scattered across Facebook, email, WhatsApp and paper forms',
   'Nobody knows which counselor is following up with whom',
   'Application status lives in someone\'s spreadsheet',
-  'Calls and meetings happen on personal Zoom and phone accounts',
+  'Calls and chats happen on personal phones and are never recorded',
   'Managers can\'t see conversion or counselor performance',
 ]
 const after = [
-  'Every lead lands automatically in one pipeline — tagged by source',
+  'Every lead lands automatically in one pipeline, tagged by source',
   'Clear owner for each student, with caseload limits per counselor',
-  'Each course application tracked from submitted to enrolled',
-  'Video & audio meetings run inside the CRM and are logged',
+  'Each application tracked from submitted to offer, visa and enrolment',
+  'Calls, WhatsApp and SMS logged on the student timeline',
   'Live dashboards for leads, stages, applications and activity',
 ]
 
